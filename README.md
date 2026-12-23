@@ -70,7 +70,7 @@ Given current market data and the geopolitical context, the system produces:
 
 ```bash
 # 1. Clone and setup
-git clone https://github.com/YOUR_USERNAME/oil-forecaster.git
+git clone https://github.com/PiriTnz/oil-forecaster.git
 cd oil-forecaster
 cp .env.example .env
 # Edit .env: add ANTHROPIC_API_KEY, optionally EIA_API_KEY and FRED_API_KEY
