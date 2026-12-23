@@ -2,7 +2,7 @@
 
 Production-grade oil price forecasting system combining ML, deep learning, and LLM analysis. Trained on 25 years of historical data (2000–2025) with explicit modeling of geopolitical events: wars, sanctions, OPEC actions, financial crises, and pandemics.
 
-[![CI](https://github.com/YOUR_USERNAME/oil-forecaster/actions/workflows/ci.yml/badge.svg)](https://github.com/YOUR_USERNAME/oil-forecaster/actions)
+[![CI](https://github.com/PiriTnz/oil-forecaster/actions/workflows/ci.yml/badge.svg)]
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.11](https://img.shields.io/badge/python-3.11-blue.svg)](https://www.python.org)
 
